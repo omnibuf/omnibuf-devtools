@@ -1,6 +1,9 @@
 # omnibuf-devtools
 
+[![CI](https://github.com/omnibuf/omnibuf-devtools/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/omnibuf/omnibuf-devtools/actions/workflows/ci.yml?query=branch%3Amain)
 [![OmniBuf Spec: v1 DRAFT-1](https://img.shields.io/badge/OmniBuf%20Spec-v1%20DRAFT--1-FF4F18)](https://omnibuf.com/spec)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE)
+[![Website](https://img.shields.io/badge/website-omnibuf.com-111111?style=flat&labelColor=111111&color=D4FF33)](https://omnibuf.com/tooling/devtools)
 
 Manifest V3 browser DevTools extension for inspecting [OmniBuf](https://omnibuf.com) HTTP responses, ConnectRPC calls, gRPC-Web streams, and local `.obuf` files. Part of the [OmniBuf tooling suite](https://omnibuf.com/tooling).
 
