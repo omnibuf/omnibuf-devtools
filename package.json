@@ -3,6 +3,7 @@
   "version": "0.1.4",
   "private": true,
   "description": "Browser DevTools extension for inspecting OmniBuf HTTP, ConnectRPC, gRPC-Web, and .obuf binary payloads",
+  "homepage": "https://omnibuf.com/tooling/devtools",
   "type": "module",
   "license": "Apache-2.0",
   "scripts": {
