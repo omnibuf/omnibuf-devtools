@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@omnibuf/core':
         specifier: ^0.1.13
-        version: 0.1.15
+        version: 0.1.16
       '@omnibuf/web':
         specifier: ^0.1.13
-        version: 0.1.15
+        version: 0.1.16
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -290,16 +290,16 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@omnibuf/core@0.1.15':
-    resolution: {integrity: sha512-WaXAkQYm+Knyzz1HOizRveMoLNRlFllLfG795YhaHJQEFbWEqe3ej6tc+m68rFj18HjXsmpN5eYswKjMdiA7gg==}
+  '@omnibuf/core@0.1.16':
+    resolution: {integrity: sha512-LbqQic/0NFeTAaB68Se6z/B6eAfuACtwc+Urgx/DS2ziCD0a9BKf8VUqo8zahb/n6bmIbtfx3wBF3CQ1lZr1hg==}
     peerDependencies:
       '@bufbuild/protobuf': '>=1.0.0 || >=2.0.0'
     peerDependenciesMeta:
       '@bufbuild/protobuf':
         optional: true
 
-  '@omnibuf/web@0.1.15':
-    resolution: {integrity: sha512-dEh1hvMEB468HnkqZLEZ3yd3uT4VXXBwVpWvOZyGicBmgtPJKpAkncLfNKaJAZ0UzbxGhqE5XHH+EkQJqTUvJQ==}
+  '@omnibuf/web@0.1.16':
+    resolution: {integrity: sha512-5UpjLFElWGfbTFx8pyB8dh86YO/UWXnlsgNrT+Fwn50PR5ug/0IL3HI2evB76OQDf3234cwMniLEs5oAU2GC1Q==}
     peerDependencies:
       '@bufbuild/protobuf': '>=1.0.0 || >=2.0.0'
     peerDependenciesMeta:
@@ -834,11 +834,11 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@omnibuf/core@0.1.15': {}
+  '@omnibuf/core@0.1.16': {}
 
-  '@omnibuf/web@0.1.15':
+  '@omnibuf/web@0.1.16':
     dependencies:
-      '@omnibuf/core': 0.1.15
+      '@omnibuf/core': 0.1.16
 
   '@types/chrome@0.3.10':
     dependencies:
