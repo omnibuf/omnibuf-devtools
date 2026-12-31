@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@omnibuf/core':
         specifier: ^0.1.13
-        version: 0.1.17
+        version: 0.1.18
       '@omnibuf/web':
         specifier: ^0.1.13
-        version: 0.1.17
+        version: 0.1.18
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -41,7 +41,7 @@ importers:
         version: 3.10.3
       tsx:
         specifier: ^4.19.2
-        version: 4.23.16
+        version: 4.23.18
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -290,16 +290,16 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@omnibuf/core@0.1.17':
-    resolution: {integrity: sha512-Mt9B5x+Ooggm22ww0kiN4kv9qkZNllM5v6DW3G66v8fK5TXlLzIBvxDWxmLVI15eZSSi99BT8NFvJrb9XXhLKQ==}
+  '@omnibuf/core@0.1.18':
+    resolution: {integrity: sha512-/Le/qgT/CrjDfDcRtyWY3ZSjQVOr2LzSp8UHvPqkoYd9ny0/BJjJApbyNVR0Whh5JYXbf+dMi0Z0NGcUX5tUYw==}
     peerDependencies:
       '@bufbuild/protobuf': '>=1.0.0 || >=2.0.0'
     peerDependenciesMeta:
       '@bufbuild/protobuf':
         optional: true
 
-  '@omnibuf/web@0.1.17':
-    resolution: {integrity: sha512-SOCdLQHSXi1pR4tTEMqJPNqKccVxjI+KylOoFId/mpk9Dfsi+NbI7FsTyz3b5J/cM7v5AODfak98cyB0LWT4+A==}
+  '@omnibuf/web@0.1.18':
+    resolution: {integrity: sha512-2NxTSbPZWW79R1aBhSzBU42gSC8eSz8XnVlPs2pgjaAWY/i0GrdVPd9I4qqUJqGkLI62qGV2M/GJ4n1vum9IJA==}
     peerDependencies:
       '@bufbuild/protobuf': '>=1.0.0 || >=2.0.0'
     peerDependenciesMeta:
@@ -646,8 +646,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  tsx@4.23.16:
-    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
+  tsx@4.23.18:
+    resolution: {integrity: sha512-nnoZb/d0N0Ix36f3lezKPIpiT2LGhUkEHuxApoHhHr4O6qujuljcjdTKmkqPFUAUABUn5pT0BArUZVPMKDK5Wg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -842,11 +842,11 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@omnibuf/core@0.1.17': {}
+  '@omnibuf/core@0.1.18': {}
 
-  '@omnibuf/web@0.1.17':
+  '@omnibuf/web@0.1.18':
     dependencies:
-      '@omnibuf/core': 0.1.17
+      '@omnibuf/core': 0.1.18
 
   '@types/chrome@0.3.10':
     dependencies:
@@ -1219,7 +1219,7 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  tsx@4.23.16:
+  tsx@4.23.18:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
